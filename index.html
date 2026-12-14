@@ -3,552 +3,508 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#16794b">
-<title>RECYCLE AR - La scuola circolare</title>
+<meta name="theme-color" content="#123f30">
+<title>RECYCLE AR | La scuola circolare</title>
 <style>
-:root {
-  --green:#16794b;
-  --light:#eaf7ef;
-  --dark:#173c2b;
-  --white:#fff;
-}
-* {box-sizing:border-box}
-body {
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#f4f8f5;
-  color:var(--dark);
-}
-header {
-  background:var(--green);
-  color:white;
-  padding:22px 18px;
-  text-align:center;
-}
-header h1 {margin:0;font-size:27px}
-header p {margin:7px 0 0}
-nav {
-  display:flex;
-  overflow-x:auto;
-  gap:7px;
-  padding:12px;
-  background:white;
-  position:sticky;
-  top:0;
-  z-index:5;
-}
-nav button {
-  border:0;
-  border-radius:20px;
-  padding:11px 15px;
-  background:var(--light);
-  color:var(--green);
-  font-weight:bold;
-  white-space:nowrap;
-}
-nav button.active {background:var(--green);color:white}
-main {max-width:850px;margin:auto;padding:16px}
-section {display:none}
-section.active {display:block}
-.card {
-  background:white;
-  border-radius:18px;
-  padding:20px;
-  margin:13px 0;
-  box-shadow:0 3px 12px #163c2b12;
-}
-.hero {
-  background:linear-gradient(135deg,#d9f4e1,#a8dfbd);
-  border-radius:22px;
-  padding:27px 20px;
-  text-align:center;
-}
-.hero .logo {font-size:65px}
-h2 {color:var(--green)}
-h3 {margin-top:5px}
-button.action {
-  background:var(--green);
-  color:white;
-  border:0;
-  padding:12px 17px;
-  border-radius:12px;
-  font-weight:bold;
-  cursor:pointer;
-}
-button:disabled {opacity:.5}
-input,textarea,select {
-  width:100%;
-  padding:12px;
-  border:1px solid #cbd9ce;
-  border-radius:10px;
-  margin:7px 0 13px;
-  font:inherit;
-}
-.grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
-}
-.character {
-  text-align:center;
-  padding:18px 10px;
-  border-radius:17px;
-  background:white;
-  border:2px solid #e3eee6;
-  cursor:pointer;
-}
-.character .emoji {font-size:48px}
-.character p {margin:5px 0}
-.small {font-size:13px;color:#617568}
-.result {font-weight:bold;color:var(--green)}
-footer {text-align:center;padding:25px;color:#718277}
-#reader {width:100%;max-width:450px;margin:15px auto}
-/* NUOVA GRAFICA RECYCLE AR */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800&display=swap');
 
-body {
-  background: #f0f7f1;
-  color: #183c2b;
+:root{
+ --green:#176b49;
+ --dark:#123f30;
+ --mint:#dff3e7;
+ --lime:#c8ed9c;
+ --cream:#f7f8f2;
+ --white:#fff;
+ --muted:#708378;
+ --line:#e6eee8;
+ --shadow:0 12px 35px rgba(18,63,48,.08);
 }
-
-header {
-  background: linear-gradient(135deg, #075b38, #26a269);
-  padding: 32px 18px;
-  box-shadow: 0 5px 18px #164c3025;
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:var(--cream);
+ color:var(--dark);
+ font-family:'DM Sans',Arial,sans-serif;
 }
-
-header h1 {
-  font-size: 34px;
-  letter-spacing: 2px;
+button{font:inherit;cursor:pointer}
+.top{
+ background:var(--dark);
+ color:white;
+ padding:19px 6%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
 }
-
-header p {
-  font-size: 15px;
-  letter-spacing: .5px;
+.brand{
+ font-family:Outfit,sans-serif;
+ font-weight:800;
+ font-size:23px;
+ letter-spacing:1px;
 }
-
-nav {
-  box-shadow: 0 4px 12px #164c3010;
-  scrollbar-width: thin;
+.brand span{color:var(--lime)}
+.top small{color:#c6ddce}
+.layout{
+ max-width:1200px;
+ margin:auto;
+ padding:25px 20px;
+ display:grid;
+ grid-template-columns:220px minmax(0,1fr);
+ gap:25px;
 }
-
-nav button {
-  transition: .25s;
-  cursor: pointer;
+.sidebar{
+ background:white;
+ padding:17px;
+ border-radius:20px;
+ height:max-content;
+ box-shadow:var(--shadow);
+ position:sticky;
+ top:15px;
 }
-
-nav button:hover {
-  background: #ccebd7;
-  transform: translateY(-2px);
+.navbtn{
+ display:flex;
+ width:100%;
+ align-items:center;
+ gap:12px;
+ border:0;
+ background:transparent;
+ color:#62776b;
+ padding:13px;
+ border-radius:12px;
+ text-align:left;
+ font-weight:700;
+ margin:3px 0;
 }
-
-nav button.active {
-  background: #087c4b;
+.navbtn:hover,.navbtn.active{
+ background:var(--mint);
+ color:var(--green);
 }
-
-main {
-  padding: 22px;
+main{min-width:0}
+.page{display:none}
+.page.active{display:block}
+.eyebrow{
+ text-transform:uppercase;
+ letter-spacing:2px;
+ font-size:11px;
+ font-weight:800;
+ color:var(--green);
 }
-
-.hero {
-  background: linear-gradient(135deg, #d8f6df, #a5e5bb, #e8f8e9);
-  padding: 38px 20px;
-  border-radius: 26px;
-  box-shadow: 0 8px 25px #18774715;
+h1,h2,h3{font-family:Outfit,Arial,sans-serif}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:10px 0}
+h2{font-size:27px}
+p{line-height:1.65}
+.hero{
+ background:linear-gradient(120deg,#d9f1df,#bce6c6);
+ border-radius:25px;
+ padding:clamp(25px,5vw,48px);
+ display:grid;
+ grid-template-columns:1.3fr .7fr;
+ align-items:center;
+ overflow:hidden;
 }
-
-.hero .logo {
-  font-size: 76px;
-  animation: float 3s ease-in-out infinite;
+.hero p{max-width:470px;color:#416451}
+.hero-art{
+ text-align:center;
+ font-size:clamp(75px,12vw,130px);
+ filter:drop-shadow(0 10px 8px #2c79522a);
 }
-
-@keyframes float {
-  0%,100% {transform: translateY(0)}
-  50% {transform: translateY(-9px)}
+.btn{
+ border:0;
+ background:var(--green);
+ color:white;
+ border-radius:12px;
+ padding:13px 19px;
+ font-weight:800;
 }
-
-.card {
-  border: 1px solid #e1eee4;
-  border-radius: 22px;
-  box-shadow: 0 5px 18px #164c3010;
-  transition: .25s;
+.btn:hover{background:var(--dark)}
+.btn.light{background:white;color:var(--green);border:1px solid var(--line)}
+.section-head{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:12px;
+ margin:28px 0 12px;
 }
-
-.card:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 9px 22px #164c3020;
+.grid{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:15px;
 }
-
-h2 {
-  font-size: 23px;
+.card{
+ background:white;
+ padding:21px;
+ border:1px solid var(--line);
+ border-radius:19px;
+ box-shadow:var(--shadow);
 }
-
-.character {
-  border: 2px solid #dceee1;
-  border-radius: 22px;
-  box-shadow: 0 5px 14px #164c3010;
-  transition: .25s;
+.mascot{
+ text-align:center;
+ cursor:pointer;
+ transition:.2s;
 }
-
-.character:hover {
-  transform: translateY(-5px);
-  border-color: #42ad73;
-  background: #f0fff4;
+.mascot:hover{transform:translateY(-5px)}
+.mascot .face{font-size:59px;margin:5px}
+.mascot h3{margin:8px 0 3px}
+.tag{
+ display:inline-block;
+ padding:6px 10px;
+ background:var(--mint);
+ color:var(--green);
+ border-radius:20px;
+ font-size:11px;
+ font-weight:800;
 }
-
-.character .emoji {
-  font-size: 55px;
+.info{margin-top:15px;min-height:110px}
+.info p{color:#61766a}
+.quiz-option{
+ width:100%;
+ padding:14px;
+ margin:7px 0;
+ border:1px solid var(--line);
+ border-radius:12px;
+ text-align:left;
+ background:#fbfdfb;
+ color:var(--dark);
+ font-weight:700;
 }
-
-button.action {
-  background: linear-gradient(135deg, #087b49, #29a66b);
-  border-radius: 14px;
-  padding: 14px 20px;
-  box-shadow: 0 4px 12px #087b4930;
-  transition: .2s;
+.quiz-option:hover{border-color:var(--green);background:var(--mint)}
+.quiz-option:disabled{opacity:.75;cursor:default}
+.answer{font-weight:800;margin:15px 0}
+.stat{
+ background:var(--mint);
+ border-radius:16px;
+ padding:18px;
 }
-
-button.action:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.07);
+.stat strong{font-family:Outfit;font-size:30px;display:block}
+.field{
+ width:100%;
+ border:1px solid #dce8df;
+ background:#fbfdfb;
+ border-radius:11px;
+ padding:13px;
+ margin:7px 0 14px;
+ font:inherit;
 }
-
-input, textarea, select {
-  border-radius: 13px;
-  background: #fbfefb;
+textarea.field{min-height:95px;resize:vertical}
+.list-item{
+ border-bottom:1px solid var(--line);
+ padding:12px 0;
 }
-
-footer {
-  background: #e4f2e7;
-  color: #28714b;
-  margin-top: 30px;
+.muted{color:var(--muted);font-size:13px}
+#reader{width:100%;max-width:420px;margin:15px auto}
+footer{text-align:center;color:var(--muted);padding:30px}
+@media(max-width:720px){
+ .layout{display:block;padding:15px}
+ .sidebar{
+  position:sticky;top:0;z-index:10;
+  display:flex;overflow-x:auto;
+  padding:7px;gap:4px;
+ }
+ .navbtn{width:auto;white-space:nowrap;font-size:12px;padding:11px}
+ .hero{grid-template-columns:1fr}
+ .hero-art{display:none}
+ .grid{gap:10px}
+ .card{padding:15px}
+ .top{padding:17px}
 }
-
-@media(max-width:600px) {
-  main {padding: 13px}
-  header h1 {font-size: 28px}
-  .grid {gap: 9px}
-  .character {padding: 14px 7px}
-}</style>
+</style>
 </head>
 <body>
 
-<header>
-  <h1>♻️ RECYCLE AR</h1>
-  <p>La scuola circolare - Ogni gesto conta!</p>
+<header class="top">
+ <div class="brand">♻ RECYCLE <span>AR</span></div>
+ <small>LA SCUOLA CIRCOLARE</small>
 </header>
 
-<nav>
-  <button class="active" onclick="showPage('home',this)">Home</button>
-  <button onclick="showPage('personaggi',this)">Personaggi</button>
-  <button onclick="showPage('qr',this)">Scansiona QR</button>
-  <button onclick="showPage('quiz',this)">Quiz</button>
-  <button onclick="showPage('riuso',this)">Seconda vita</button>
-  <button onclick="showPage('condividi',this)">Condividi</button>
-  <button onclick="showPage('impatto',this)">Impatto</button>
-</nav>
+<div class="layout">
+<aside class="sidebar">
+ <button class="navbtn active" data-page="home">🏡 Home</button>
+ <button class="navbtn" data-page="characters">🌱 Personaggi</button>
+ <button class="navbtn" data-page="qr">📷 Scansiona QR</button>
+ <button class="navbtn" data-page="quiz">🎮 Eco Quiz</button>
+ <button class="navbtn" data-page="reuse">💡 Seconda vita</button>
+ <button class="navbtn" data-page="share">🤝 Condividi</button>
+ <button class="navbtn" data-page="impact">🌍 Impatto</button>
+</aside>
 
 <main>
 
-<section id="home" class="active">
-  <div class="hero">
-    <div class="logo">🌍♻️</div>
-    <h2>Benvenuto in RECYCLE AR!</h2>
-    <p>Trasforma la tua scuola in una comunità sostenibile.</p>
-    <button class="action" onclick="showPage('personaggi')">Scopri i personaggi</button>
+<section class="page active" id="home">
+ <div class="hero">
+  <div>
+   <div class="eyebrow">Piccoli gesti, grande cambiamento</div>
+   <h1>Il futuro è<br>nelle tue mani.</h1>
+   <p>Scopri il mondo del riciclo, gioca, impara e trasforma la tua scuola in una comunità senza sprechi.</p>
+   <button class="btn" onclick="go('characters')">Inizia l'esperienza →</button>
   </div>
-  <div class="card">
-    <h2>La nostra missione</h2>
-    <p>Ridurre gli sprechi, riciclare correttamente, riparare gli oggetti e dare nuova vita ai materiali.</p>
-  </div>
-  <div class="card">
-    <h2>Come funziona?</h2>
-    <p>🔎 Scansiona i QR code vicino ai cestini.</p>
-    <p>🎮 Impara giocando con i quiz.</p>
-    <p>💡 Scopri come riutilizzare gli oggetti.</p>
-    <p>🌱 Contribuisci a rendere la scuola più sostenibile.</p>
-  </div>
+  <div class="hero-art">🌍♻️</div>
+ </div>
+ <div class="section-head">
+  <div><div class="eyebrow">Esplora</div><h2>Da dove vuoi iniziare?</h2></div>
+ </div>
+ <div class="grid">
+  <div class="card"><div style="font-size:34px">🧴</div><h3>Impara a riciclare</h3><p class="muted">Conosci i materiali con i nostri personaggi.</p></div>
+  <div class="card"><div style="font-size:34px">🎯</div><h3>Mettiti alla prova</h3><p class="muted">Rispondi ai quiz e conquista punti.</p></div>
+  <div class="card"><div style="font-size:34px">🔄</div><h3>Riduci gli sprechi</h3><p class="muted">Trova nuovi usi per gli oggetti.</p></div>
+  <div class="card"><div style="font-size:34px">🌿</div><h3>Fai la differenza</h3><p class="muted">Scopri il tuo contributo ambientale.</p></div>
+ </div>
+ <div class="card" style="margin-top:16px">
+  <div class="eyebrow">La nostra missione</div>
+  <h2>Una scuola, zero sprechi.</h2>
+  <p>RECYCLE AR promuove raccolta differenziata, riuso, riparazione e condivisione. Perché un oggetto non è sempre un rifiuto: può diventare una nuova opportunità.</p>
+ </div>
 </section>
 
-<section id="personaggi">
-  <h2>I nostri amici del riciclo</h2>
-  <p>Ogni personaggio ti insegna a riconoscere un materiale.</p>
-  <div class="grid">
-    <div class="character" onclick="material('plastica')">
-      <div class="emoji">🧴</div><h3>PLASTY</h3><p>La plastica</p>
-    </div>
-    <div class="character" onclick="material('carta')">
-      <div class="emoji">📦</div><h3>CARTY</h3><p>La carta</p>
-    </div>
-    <div class="character" onclick="material('metallo')">
-      <div class="emoji">🥫</div><h3>LATTY</h3><p>I metalli</p>
-    </div>
-    <div class="character" onclick="material('vetro')">
-      <div class="emoji">🍾</div><h3>GLASSY</h3><p>Il vetro</p>
-    </div>
-  </div>
-  <div class="card" id="materialInfo">
-    <h3>Scegli un personaggio!</h3>
-    <p>Scopri i consigli per riciclare correttamente.</p>
-  </div>
+<section class="page" id="characters">
+ <div class="eyebrow">I tuoi compagni di avventura</div>
+ <h1>Conosci i nostri eroi!</h1>
+ <p>Seleziona un personaggio per scoprire i suoi consigli.</p>
+ <div class="grid">
+  <div class="card mascot" onclick="material('plastica')"><div class="face">🧴</div><span class="tag">PLASTICA</span><h3>PLASTY</h3><p class="muted">L'eroe degli imballaggi</p></div>
+  <div class="card mascot" onclick="material('carta')"><div class="face">📦</div><span class="tag">CARTA</span><h3>CARTY</h3><p class="muted">L'amico della carta</p></div>
+  <div class="card mascot" onclick="material('metallo')"><div class="face">🥫</div><span class="tag">METALLO</span><h3>LATTY</h3><p class="muted">Il difensore dei metalli</p></div>
+  <div class="card mascot" onclick="material('vetro')"><div class="face">🍾</div><span class="tag">VETRO</span><h3>GLASSY</h3><p class="muted">Il custode del vetro</p></div>
+ </div>
+ <div class="card info" id="materialInfo"><h3>✨ Seleziona un eroe</h3><p>Qui appariranno le informazioni sul materiale.</p></div>
 </section>
 
-<section id="qr">
-  <h2>Scansiona il QR code</h2>
-  <div class="card">
-    <p>Inquadra il codice vicino a un cestino per scoprire il materiale e i consigli del personaggio.</p>
-    <button class="action" onclick="startScanner()">📷 Avvia fotocamera</button>
-    <div id="reader"></div>
-    <p id="qrStatus" class="small">La fotocamera richiede il permesso del browser e una connessione HTTPS.</p>
-    <label for="manualQR">Oppure inserisci il materiale manualmente:</label>
-    <select id="manualQR">
-      <option value="">Scegli un materiale</option>
-      <option value="plastica">Plastica</option>
-      <option value="carta">Carta</option>
-      <option value="metallo">Metallo</option>
-      <option value="vetro">Vetro</option>
-    </select>
-    <button class="action" onclick="manualScan()">Conferma</button>
-  </div>
+<section class="page" id="qr">
+ <div class="eyebrow">Tecnologia al servizio dell'ambiente</div>
+ <h1>Scansiona e scopri!</h1>
+ <div class="card">
+  <p>Inquadra il QR code vicino al cestino per aprire la scheda del materiale.</p>
+  <button class="btn" onclick="startQR()">📷 Avvia la scansione</button>
+  <div id="reader"></div>
+  <p id="qrStatus" class="muted">La fotocamera richiede una connessione HTTPS e il permesso del browser.</p>
+  <hr style="border:0;border-top:1px solid var(--line)">
+  <h3>Oppure scegli un materiale</h3>
+  <select id="manualMaterial" class="field">
+   <option value="">Seleziona materiale</option>
+   <option value="plastica">Plastica</option>
+   <option value="carta">Carta</option>
+   <option value="metallo">Metallo</option>
+   <option value="vetro">Vetro</option>
+  </select>
+  <button class="btn light" onclick="manualQR()">Apri scheda</button>
+ </div>
 </section>
 
-<section id="quiz">
-  <h2>Eco Quiz 🌱</h2>
-  <div class="card">
-    <p id="question">Dove si butta una bottiglia di plastica vuota?</p>
-    <div id="answers"></div>
-    <p id="quizResult" class="result"></p>
-    <button class="action" id="nextQuestion" onclick="nextQuiz()">Prossima domanda</button>
-    <p>Punti conquistati: <strong id="score">0</strong></p>
-  </div>
+<section class="page" id="quiz">
+ <div class="eyebrow">Impara giocando</div>
+ <h1>Eco Quiz 🎮</h1>
+ <div class="card">
+  <div class="tag" id="questionNumber">DOMANDA 1</div>
+  <h2 id="question">Caricamento...</h2>
+  <div id="answers"></div>
+  <p class="answer" id="feedback"></p>
+  <button class="btn" id="next" onclick="nextQuestion()" disabled>Prossima domanda →</button>
+  <p class="muted">Punteggio: <strong id="score">0</strong> punti</p>
+ </div>
 </section>
 
-<section id="riuso">
-  <h2>Diamo una seconda vita agli oggetti!</h2>
-  <div class="card">
-    <h3>📦 Scatole di cartone</h3>
-    <p>Possono diventare contenitori, portaoggetti o materiale creativo.</p>
-  </div>
-  <div class="card">
-    <h3>🫙 Barattoli di vetro</h3>
-    <p>Possono essere trasformati in portapenne o piccoli contenitori.</p>
-  </div>
-  <div class="card">
-    <h3>🧴 Bottiglie di plastica</h3>
-    <p>Possono diventare strumenti per attività artistiche e creative.</p>
-  </div>
-  <div class="card">
-    <h3>📄 Fogli usati</h3>
-    <p>Possono essere riutilizzati sul retro per appunti e bozze.</p>
-  </div>
+<section class="page" id="reuse">
+ <div class="eyebrow">Non buttare, reinventa!</div>
+ <h1>Ogni oggetto ha una seconda vita.</h1>
+ <div class="grid">
+  <div class="card"><div style="font-size:40px">📦</div><h3>Cartone</h3><p>Trasformalo in portapenne, organizer o materiale per lavoretti creativi.</p></div>
+  <div class="card"><div style="font-size:40px">🫙</div><h3>Barattoli</h3><p>Riutilizzali come contenitori o vasetti decorativi.</p></div>
+  <div class="card"><div style="font-size:40px">👕</div><h3>Vestiti</h3><p>Scambiali, riparali o trasformali in nuovi oggetti.</p></div>
+  <div class="card"><div style="font-size:40px">📄</div><h3>Fogli</h3><p>Usa il retro dei fogli stampati per appunti e bozze.</p></div>
+  <div class="card"><div style="font-size:40px">✏️</div><h3>Cancelleria</h3><p>Condividi penne, righelli e materiali ancora utilizzabili.</p></div>
+  <div class="card"><div style="font-size:40px">🔧</div><h3>Riparazione</h3><p>Prima di sostituire un oggetto, verifica se può essere riparato.</p></div>
+ </div>
 </section>
 
-<section id="condividi">
-  <h2>Ripara e condividi 🤝</h2>
-  <div class="card">
-    <p>Hai un oggetto scolastico che non usi più? Proponilo per il riutilizzo!</p>
-    <label>Nome dell'oggetto</label>
-    <input id="objectName" placeholder="Es. quaderno, astuccio...">
-    <label>Descrizione</label>
-    <textarea id="objectDescription" placeholder="Descrivi l'oggetto e come potrebbe essere riutilizzato"></textarea>
-    <button class="action" onclick="addObject()">Pubblica proposta</button>
-    <p id="shareMessage" class="result"></p>
-  </div>
-  <div class="card">
-    <h3>Proposte della scuola</h3>
-    <div id="objectList">Ancora nessuna proposta.</div>
-    <p class="small">Le proposte sono salvate su questo dispositivo e non sono ancora visibili agli altri utenti.</p>
-  </div>
+<section class="page" id="share">
+ <div class="eyebrow">La sostenibilità è collaborazione</div>
+ <h1>Ripara e condividi 🤝</h1>
+ <div class="card">
+  <p>Proponi un oggetto che potrebbe essere riutilizzato da un altro studente.</p>
+  <label>Nome dell'oggetto</label>
+  <input class="field" id="objectName" placeholder="Es. quaderno, astuccio...">
+  <label>Descrizione</label>
+  <textarea class="field" id="objectDescription" placeholder="Descrivi l'oggetto..."></textarea>
+  <button class="btn" onclick="addProposal()">Pubblica proposta</button>
+  <p id="shareMessage" class="muted"></p>
+ </div>
+ <div class="card" style="margin-top:15px">
+  <h3>Le proposte inserite</h3>
+  <div id="proposalList"></div>
+  <p class="muted">Le proposte sono salvate sul dispositivo utilizzato. Per condividerle tra tutti gli studenti servirà un archivio online comune.</p>
+ </div>
 </section>
 
-<section id="impatto">
-  <h2>Il nostro impatto 🌍</h2>
-  <div class="card">
-    <h3>Le tue attività</h3>
-    <p>Quiz completati: <strong id="quizCount">0</strong></p>
-    <p>Punti ottenuti: <strong id="impactScore">0</strong></p>
-    <p>Proposte di riutilizzo: <strong id="proposalCount">0</strong></p>
-    <p class="small">Questi sono dati dimostrativi del singolo dispositivo, non il totale della scuola.</p>
-  </div>
+<section class="page" id="impact">
+ <div class="eyebrow">Ogni azione conta</div>
+ <h1>Il nostro impatto 🌍</h1>
+ <div class="grid">
+  <div class="stat"><span class="muted">Punti conquistati</span><strong id="impactScore">0</strong></div>
+  <div class="stat"><span class="muted">Quiz completati</span><strong id="impactQuiz">0</strong></div>
+  <div class="stat"><span class="muted">Proposte inserite</span><strong id="impactProposals">0</strong></div>
+  <div class="stat"><span class="muted">Livello</span><strong id="level">🌱</strong></div>
+ </div>
+ <div class="card" style="margin-top:16px">
+  <h3>Il cambiamento comincia da te</h3>
+  <p>Usa RECYCLE AR, condividi idee e incoraggia i tuoi compagni a ridurre gli sprechi.</p>
+  <p class="muted">I dati attuali sono locali e dimostrativi: non rappresentano ancora il totale della scuola.</p>
+ </div>
 </section>
 
 </main>
+</div>
 
-<footer>
-  RECYCLE AR ♻️ - La scuola circolare<br>
-  <span class="small">Riduci, riutilizza, ricicla!</span>
-</footer>
+<footer>♻ RECYCLE AR · LA SCUOLA CIRCOLARE<br>Riduci · Riutilizza · Ripara · Ricicla</footer>
 
+<script src="https://unpkg.com/html5-qrcode"></script>
 <script>
-const materials = {
-  plastica: {
-    name:"PLASTY 🧴",
-    text:"La plastica può essere riciclata. Svuota gli imballaggi e segui le regole del tuo Comune. Non tutti gli oggetti di plastica vanno nel contenitore della plastica."
-  },
-  carta: {
-    name:"CARTY 📦",
-    text:"Carta e cartone puliti possono essere riciclati. Evita di conferire carta sporca di cibo o materiali non riciclabili insieme alla carta."
-  },
-  metallo: {
-    name:"LATTY 🥫",
-    text:"Lattine e imballaggi metallici possono essere recuperati. Controlla sempre le indicazioni del tuo Comune."
-  },
-  vetro: {
-    name:"GLASSY 🍾",
-    text:"Bottiglie e vasetti di vetro possono essere riciclati. Cristallo, ceramica e specchi non vanno automaticamente nel contenitore del vetro."
-  }
+const data={
+ plastica:{name:"PLASTY 🧴",text:"Gli imballaggi in plastica vanno conferiti secondo le regole del tuo Comune. Svuota i contenitori e verifica le indicazioni locali. Non tutti gli oggetti in plastica sono imballaggi."},
+ carta:{name:"CARTY 📦",text:"Giornali, fogli e cartoni puliti possono essere riciclati. Carta unta o sporca di cibo non va normalmente nella raccolta della carta."},
+ metallo:{name:"LATTY 🥫",text:"Lattine e imballaggi metallici possono essere recuperati. Controlla le indicazioni del servizio di raccolta locale."},
+ vetro:{name:"GLASSY 🍾",text:"Bottiglie e vasetti sono normalmente conferibili nel vetro. Specchi, ceramica e cristallo richiedono invece raccolte diverse."}
 };
 
-function showPage(id,btn) {
-  document.querySelectorAll("main section").forEach(s=>s.classList.remove("active"));
-  document.getElementById(id).classList.add("active");
-  document.querySelectorAll("nav button").forEach(b=>b.classList.remove("active"));
-  if(btn) btn.classList.add("active");
-  if(id==="impatto") updateImpact();
+function go(id){
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+ document.getElementById(id).classList.add("active");
+ document.querySelectorAll(".navbtn").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+ if(id==="impact")updateImpact();
+ if(id==="share")renderProposals();
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+document.querySelectorAll(".navbtn").forEach(b=>b.addEventListener("click",()=>go(b.dataset.page)));
+
+function material(type){
+ const m=data[type];
+ document.getElementById("materialInfo").innerHTML="<h3>"+m.name+"</h3><p>"+m.text+"</p><span class='tag'>IL TUO GESTO CONTA</span>";
 }
 
-function material(type) {
-  const m=materials[type];
-  document.getElementById("materialInfo").innerHTML=
-    "<h3>"+m.name+"</h3><p>"+m.text+"</p>";
-}
-
-const questions = [
-  {q:"Dove si butta una bottiglia di plastica vuota?",a:["Nella plastica","Nell'organico","Nell'indifferenziato"],correct:0},
-  {q:"Quale carta non va normalmente nella raccolta della carta?",a:["Giornale pulito","Cartone pulito","Carta unta di cibo"],correct:2},
-  {q:"Che cosa possiamo fare con un quaderno usato solo a metà?",a:["Buttarlo","Usare le pagine rimaste","Lasciarlo a terra"],correct:1},
-  {q:"Quale comportamento riduce gli sprechi?",a:["Riparare un oggetto","Comprare sempre nuovo","Buttare tutto"],correct:0},
-  {q:"Dove si conferiscono normalmente bottiglie e vasetti di vetro?",a:["Nella carta","Nel vetro","Nella plastica"],correct:1}
+const questions=[
+ {q:"Dove si conferisce normalmente una bottiglia di plastica vuota?",a:["Nella raccolta degli imballaggi in plastica","Nella carta","Nell'organico"],c:0},
+ {q:"Quale carta non va normalmente riciclata insieme alla carta pulita?",a:["Giornale","Cartone pulito","Carta unta di cibo"],c:2},
+ {q:"Cosa puoi fare con un quaderno usato solo a metà?",a:["Buttarlo","Usare le pagine rimaste","Lasciarlo in classe"],c:1},
+ {q:"Qual è la scelta più sostenibile se un oggetto è riparabile?",a:["Ripararlo","Buttarlo subito","Comprarne uno nuovo"],c:0},
+ {q:"Quale oggetto è normalmente adatto alla raccolta del vetro?",a:["Un bicchiere di cristallo","Un vasetto di vetro","Uno specchio"],c:1}
 ];
-
-let qIndex=0,score=Number(localStorage.getItem("score")||0);
-let completed=Number(localStorage.getItem("completed")||0);
+let index=0;
+let score=Number(localStorage.getItem("recycleScore")||0);
+let completed=Number(localStorage.getItem("recycleCompleted")||0);
 let answered=false;
 
-function renderQuiz() {
-  answered=false;
-  const q=questions[qIndex];
-  document.getElementById("question").textContent=q.q;
-  document.getElementById("quizResult").textContent="";
-  document.getElementById("nextQuestion").disabled=true;
-  document.getElementById("answers").innerHTML="";
-  q.a.forEach((answer,i)=>{
-    const b=document.createElement("button");
-    b.className="action";
-    b.style.display="block";
-    b.style.width="100%";
-    b.style.margin="9px 0";
-    b.textContent=answer;
-    b.onclick=()=>checkAnswer(i);
-    document.getElementById("answers").appendChild(b);
-  });
-  document.getElementById("score").textContent=score;
+function renderQuiz(){
+ answered=false;
+ const q=questions[index];
+ document.getElementById("questionNumber").textContent="DOMANDA "+(index+1)+" DI "+questions.length;
+ document.getElementById("question").textContent=q.q;
+ document.getElementById("feedback").textContent="";
+ document.getElementById("next").disabled=true;
+ document.getElementById("answers").innerHTML="";
+ q.a.forEach((a,i)=>{
+  const b=document.createElement("button");
+  b.className="quiz-option";
+  b.textContent=a;
+  b.onclick=()=>answer(i);
+  document.getElementById("answers").appendChild(b);
+ });
+ document.getElementById("score").textContent=score;
+}
+function answer(i){
+ if(answered)return;
+ answered=true;
+ completed++;
+ const q=questions[index];
+ const buttons=document.querySelectorAll(".quiz-option");
+ buttons.forEach(b=>b.disabled=true);
+ if(i===q.c){
+  score+=10;
+  document.getElementById("feedback").textContent="✨ Risposta corretta! +10 punti";
+ }else{
+  document.getElementById("feedback").textContent="🌱 La risposta corretta era: "+q.a[q.c];
+ }
+ localStorage.setItem("recycleScore",score);
+ localStorage.setItem("recycleCompleted",completed);
+ document.getElementById("score").textContent=score;
+ document.getElementById("next").disabled=false;
+}
+function nextQuestion(){
+ index=(index+1)%questions.length;
+ renderQuiz();
 }
 
-function checkAnswer(i) {
-  if(answered)return;
-  answered=true;
-  const correct=questions[qIndex].correct;
-  completed++;
-  if(i===correct) {
-    score+=10;
-    document.getElementById("quizResult").textContent="Bravissimo! Risposta corretta! +10 punti 🌟";
-  } else {
-    document.getElementById("quizResult").textContent="Non proprio! La risposta giusta era: "+questions[qIndex].a[correct];
-  }
-  localStorage.setItem("score",score);
-  localStorage.setItem("completed",completed);
-  document.getElementById("score").textContent=score;
-  document.getElementById("nextQuestion").disabled=false;
+function getProposals(){
+ try{return JSON.parse(localStorage.getItem("recycleProposals")||"[]")}catch(e){return []}
+}
+function addProposal(){
+ const name=document.getElementById("objectName").value.trim();
+ const desc=document.getElementById("objectDescription").value.trim();
+ if(!name||!desc){document.getElementById("shareMessage").textContent="Inserisci nome e descrizione.";return}
+ const items=getProposals();
+ items.push({name,desc});
+ localStorage.setItem("recycleProposals",JSON.stringify(items));
+ document.getElementById("objectName").value="";
+ document.getElementById("objectDescription").value="";
+ document.getElementById("shareMessage").textContent="Proposta salvata!";
+ renderProposals();
+}
+function renderProposals(){
+ const items=getProposals();
+ const el=document.getElementById("proposalList");
+ el.innerHTML="";
+ if(!items.length){el.textContent="Nessuna proposta ancora.";return}
+ items.forEach(item=>{
+  const div=document.createElement("div");
+  div.className="list-item";
+  const title=document.createElement("strong");
+  title.textContent=item.name;
+  const desc=document.createElement("p");
+  desc.textContent=item.desc;
+  desc.className="muted";
+  div.append(title,desc);
+  el.appendChild(div);
+ });
+}
+function updateImpact(){
+ document.getElementById("impactScore").textContent=score;
+ document.getElementById("impactQuiz").textContent=completed;
+ document.getElementById("impactProposals").textContent=getProposals().length;
+ document.getElementById("level").textContent=score>=100?"🌳 Esperto":score>=30?"🌿 Esploratore":"🌱 Principiante";
 }
 
-function nextQuiz() {
-  qIndex=(qIndex+1)%questions.length;
-  renderQuiz();
+let qrScanner=null;
+async function startQR(){
+ const status=document.getElementById("qrStatus");
+ if(!window.Html5Qrcode){status.textContent="Lettore non disponibile. Ricarica la pagina e riprova.";return}
+ try{
+  if(qrScanner){await qrScanner.stop();qrScanner=null}
+  qrScanner=new Html5Qrcode("reader");
+  await qrScanner.start(
+   {facingMode:"environment"},
+   {fps:10,qrbox:{width:230,height:230}},
+   async text=>{
+    await qrScanner.stop();
+    qrScanner=null;
+    const value=text.toLowerCase();
+    const type=Object.keys(data).find(k=>value.includes(k));
+    if(type){go("characters");material(type);status.textContent="QR riconosciuto: "+text}
+    else{status.textContent="Codice letto. Per aprire una scheda, il QR deve contenere plastica, carta, metallo o vetro."}
+   },
+   ()=>{}
+  );
+  status.textContent="Inquadra il codice QR.";
+ }catch(e){
+  status.textContent="Fotocamera non disponibile: verifica i permessi del browser e la connessione HTTPS.";
+ }
 }
-
-function updateImpact() {
-  document.getElementById("quizCount").textContent=completed;
-  document.getElementById("impactScore").textContent=score;
-  document.getElementById("proposalCount").textContent=getObjects().length;
+function manualQR(){
+ const type=document.getElementById("manualMaterial").value;
+ if(!type)return;
+ go("characters");
+ material(type);
 }
-
-function getObjects() {
-  return JSON.parse(localStorage.getItem("proposals")||"[]");
-}
-
-function addObject() {
-  const name=document.getElementById("objectName").value.trim();
-  const description=document.getElementById("objectDescription").value.trim();
-  if(!name||!description) {
-    document.getElementById("shareMessage").textContent="Compila entrambi i campi.";
-    return;
-  }
-  const list=getObjects();
-  list.push({name,description});
-  localStorage.setItem("proposals",JSON.stringify(list));
-  document.getElementById("objectName").value="";
-  document.getElementById("objectDescription").value="";
-  document.getElementById("shareMessage").textContent="Proposta salvata su questo dispositivo!";
-  renderObjects();
-}
-
-function renderObjects() {
-  const list=getObjects();
-  document.getElementById("objectList").innerHTML=list.length
-    ?list.map(o=>"<div class='card'><strong>"+escapeText(o.name)+"</strong><p>"+escapeText(o.description)+"</p></div>").join("")
-    :"Ancora nessuna proposta.";
-}
-
-function escapeText(s) {
-  return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-}
-
-let scanner=null;
-
-async function startScanner() {
-  const status=document.getElementById("qrStatus");
-  if(!window.Html5Qrcode) {
-    status.textContent="Lettore QR non disponibile. Puoi usare la scelta manuale qui sotto.";
-    return;
-  }
-  try {
-    scanner=new Html5Qrcode("reader");
-    await scanner.start(
-      {facingMode:"environment"},
-      {fps:10,qrbox:{width:230,height:230}},
-      async text=>{
-        await scanner.stop();
-        scanner=null;
-        status.textContent="QR letto: "+text;
-        const value=text.toLowerCase();
-        const type=Object.keys(materials).find(k=>value.includes(k));
-        if(type) {
-          showPage("personaggi");
-          material(type);
-        } else {
-          status.textContent="Codice letto. Per ora usa un QR con la parola plastica, carta, metallo o vetro.";
-        }
-      },
-      ()=>{}
-    );
-    status.textContent="Inquadra il QR code.";
-  } catch(e) {
-    status.textContent="Non riesco ad aprire la fotocamera. Controlla i permessi del browser.";
-  }
-}
-
-function manualScan() {
-  const type=document.getElementById("manualQR").value;
-  if(!type)return;
-  showPage("personaggi");
-  material(type);
-}
-
 renderQuiz();
-renderObjects();
+renderProposals();
 updateImpact();
 </script>
-<script src="https://unpkg.com/html5-qrcode"></script>
 </body>
 </html>
 
