@@ -379,7 +379,17 @@ function material(type){
  document.getElementById("materialInfo").innerHTML="<h3>"+m.name+"</h3><p>"+m.text+"</p><span class='tag'>IL TUO GESTO CONTA</span>";
 }
 
-const questions=[
+function openMaterialFromQR(){
+ const params = new URLSearchParams(window.location.search);
+ const type = params.get("material");
+
+ if(data[type]){
+   go("characters");
+   material(type);
+ }
+}
+
+window.addEventListener("load", openMaterialFromQR);const questions=[
  {q:"Dove si conferisce normalmente una bottiglia di plastica vuota?",a:["Nella raccolta degli imballaggi in plastica","Nella carta","Nell'organico"],c:0},
  {q:"Quale carta non va normalmente riciclata insieme alla carta pulita?",a:["Giornale","Cartone pulito","Carta unta di cibo"],c:2},
  {q:"Cosa puoi fare con un quaderno usato solo a metà?",a:["Buttarlo","Usare le pagine rimaste","Lasciarlo in classe"],c:1},
